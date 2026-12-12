@@ -11,7 +11,7 @@ public class MyBot : IChessBot
     // --- Configuration ---
     private static readonly bool PerMoveDebugging = true;
     private static readonly bool PerDepthDebugging = false;
-    private static readonly bool ConstantDepth = true;
+    private static readonly bool ConstantDepth = false;
     private static readonly short MaxDepth = 5;
     private static readonly bool UseFixedTimePerMove = false;
     private static readonly int FixedTimePerMoveMs = 500;
@@ -34,7 +34,7 @@ public class MyBot : IChessBot
     // -- TUNABLE SEARCH & EVAL PARAMETERS --
 
     // Piece Values (P, N, B, R, Q, K)
-    private static readonly int[] MG_PieceValues = { 100, 305, 310, 500, 900, 0 };
+    private static readonly int[] MG_PieceValues = { 100, 305, 310, 500, 910, 0 };
     private static readonly int[] EG_PieceValues = { 120, 290, 305, 510, 950, 0 };
 
     // -- Piece Square Tables (Perspective of White, Black's are flipped via XOR 56) --

@@ -14,7 +14,7 @@ public class EvilBot : IChessBot
     // --- Configuration ---
     private static readonly bool PerMoveDebugging = true;
     private static readonly bool PerDepthDebugging = false;
-    private static readonly bool ConstantDepth = true;
+    private static readonly bool ConstantDepth = false;
     private static readonly short MaxDepth = 5;
     private static readonly bool UseFixedTimePerMove = false;
     private static readonly int FixedTimePerMoveMs = 500;
